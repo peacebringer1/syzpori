@@ -9,7 +9,7 @@
 # 'term' is good in my case, so that's my choice. 
 family = "Syzpori Mono"
 spacing = "term"
-serifs = "slab"
+serifs = "sans"
 exportGlyphNames = false # I don't use kitty?
 noLigation = true
 
